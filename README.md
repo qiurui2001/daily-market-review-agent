@@ -22,27 +22,27 @@ objectively against what the market actually did.
 ## 📊 Live Track Record
 
 <!-- TRACK_RECORD:START -->
-_Last updated: **2026-11-21** · auto-generated from `prediction_ledger.jsonl`_
+_Last updated: **2026-11-24** · auto-generated from `prediction_ledger.jsonl`_
 
-**Overall hit rate: 70.2%** (95% CI 56–81) · **47 scored predictions · 4 trading days**
+**Overall hit rate: 54.1%** (95% CI 42–66) · **61 scored predictions · 5 trading days**
 
 | Capability | Hit rate | n |
 |---|---|---|
-| Direction | 70% | 33 |
-| Sector | 62% | 8 |
-| Event | 67% | 3 |
+| Direction | 53% | 43 |
+| Sector | 45% | 11 |
+| Event | 50% | 4 |
 | Risk | 100% | 3 |
 
 **Latest calls**
 
 | Date | Instrument | Call | Result |
 |---|---|---|---|
-| 2026-11-20 | S&P 500 | 🟡   中性：低开反抽/区间磨底     33%   30%   反抽至 6950–… | ⏳ Pending |
-| 2026-11-20 | S&P 500 | 🟢   乐观：事件驱动修复     12%   15%   标普站上 7100→  … | ⏳ Pending |
-| 2026-11-20 | S&P 500 | 标普500（SPY）   减仓/反弹空   反抽 7250 附近   收盘站稳   … | ⏳ Pending |
-| 2026-11-20 | S&P 500 | RSP 等权     多（相对价值首选）     现价 207.44   收盘跌破 … | ⏳ Pending |
-| 2026-11-20 | S&P 500 | NVDA     不参与（0%）     —   —   观察   147     … | ⏳ Pending |
-| 2026-11-20 | Semis (SMH) | SMH 半导体     禁止做多（硬规则）     —   —   —   0%  … | ⏳ Pending |
+| 2026-11-20 | S&P 500 | 🟡   中性：低开反抽/区间磨底     33%   30%   反抽至 6950–… | ❌ Miss |
+| 2026-11-20 | S&P 500 | 🟢   乐观：事件驱动修复     12%   15%   标普站上 7100→  … | ⚠️ Partial |
+| 2026-11-20 | S&P 500 | 标普500（SPY）   减仓/反弹空   反抽 7250 附近   收盘站稳   … | ⚠️ Partial |
+| 2026-11-20 | S&P 500 | RSP 等权     多（相对价值首选）     现价 207.44   收盘跌破 … | ❌ Miss |
+| 2026-11-20 | S&P 500 | NVDA     不参与（0%）     —   —   观察   147     … | ⚠️ Partial |
+| 2026-11-20 | Semis (SMH) | SMH 半导体     禁止做多（硬规则）     —   —   —   0%  … | ⚠️ Partial |
 <!-- TRACK_RECORD:END -->
 
 <details>
