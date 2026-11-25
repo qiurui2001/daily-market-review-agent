@@ -1,10 +1,10 @@
 # Live Track Record
 
-_Last updated: 2026-11-24 · 61 scored predictions · 5 trading days (2026-10-12 ~ 2026-11-20)_
+_Last updated: 2026-11-25 · 61 scored predictions · 5 trading days (2026-10-12 ~ 2026-11-20)_
 
 ## Overall
 
-**54.1%** (95% CI 42–66) · loose (hit+partial) 72.1%
+**54.1%** (95% CI 42–66) · loose (hit+partial) 70.5%
 
 ## By capability
 
