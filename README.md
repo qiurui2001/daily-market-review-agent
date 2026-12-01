@@ -22,7 +22,7 @@ objectively against what the market actually did.
 ## 📊 Live Track Record
 
 <!-- TRACK_RECORD:START -->
-_Last updated: **2026-11-28** · auto-generated from `prediction_ledger.jsonl`_
+_Last updated: **2026-12-01** · auto-generated from `prediction_ledger.jsonl`_
 
 **Overall hit rate: 54.1%** (95% CI 42–66) · **61 scored predictions · 5 trading days**
 
