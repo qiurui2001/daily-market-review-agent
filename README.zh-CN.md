@@ -20,7 +20,7 @@
 ## 📊 Live Track Record（实时战绩）
 
 <!-- TRACK_RECORD:START -->
-_最后更新：**2026-12-03** · 由 `prediction_ledger.jsonl` 自动生成_
+_最后更新：**2026-12-04** · 由 `prediction_ledger.jsonl` 自动生成_
 
 **总体命中率 54.1%**（95% 置信区间 42–66）· **已核验 61 条 · 覆盖 5 个交易日**
 
