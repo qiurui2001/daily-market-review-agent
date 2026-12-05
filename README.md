@@ -22,7 +22,7 @@ objectively against what the market actually did.
 ## 📊 Live Track Record
 
 <!-- TRACK_RECORD:START -->
-_Last updated: **2026-12-04** · auto-generated from `prediction_ledger.jsonl`_
+_Last updated: **2026-12-05** · auto-generated from `prediction_ledger.jsonl`_
 
 **Overall hit rate: 54.1%** (95% CI 42–66) · **61 scored predictions · 5 trading days**
 
@@ -42,7 +42,7 @@ _Last updated: **2026-12-04** · auto-generated from `prediction_ledger.jsonl`_
 | 2026-11-20 | S&P 500 | 标普500（SPY）   减仓/反弹空   反抽 7250 附近   收盘站稳   … | ⚠️ Partial |
 | 2026-11-20 | S&P 500 | RSP 等权     多（相对价值首选）     现价 207.44   收盘跌破 … | ❌ Miss |
 | 2026-11-20 | S&P 500 | NVDA     不参与（0%）     —   —   观察   147     … | ⚠️ Partial |
-| 2026-11-20 | Semis (SMH) | SMH 半导体     禁止做多（硬规则）     —   —   —   0%  … | ❌ Miss |
+| 2026-11-20 | Semis (SMH) | SMH 半导体     禁止做多（硬规则）     —   —   —   0%  … | ⚠️ Partial |
 <!-- TRACK_RECORD:END -->
 
 <details>
