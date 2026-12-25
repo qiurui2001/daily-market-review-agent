@@ -22,14 +22,14 @@ objectively against what the market actually did.
 ## 📊 Live Track Record
 
 <!-- TRACK_RECORD:START -->
-_Last updated: **2026-12-24** · auto-generated from `prediction_ledger.jsonl`_
+_Last updated: **2026-12-25** · auto-generated from `prediction_ledger.jsonl`_
 
-**Overall hit rate: 54.1%** (95% CI 42–66) · **61 scored predictions · 5 trading days**
+**Overall hit rate: 51.6%** (95% CI 39–64) · **62 scored predictions · 5 trading days**
 
 | Capability | Hit rate | n |
 |---|---|---|
 | Direction | 53% | 43 |
-| Sector | 45% | 11 |
+| Sector | 33% | 12 |
 | Event | 50% | 4 |
 | Risk | 100% | 3 |
 
