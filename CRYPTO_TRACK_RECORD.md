@@ -1,4 +1,4 @@
-> Auto-generated from `crypto_ledger.jsonl` on 2027-01-01. Research only, not investment advice.
+> Auto-generated from `crypto_ledger.jsonl` on 2027-01-02. Research only, not investment advice.
 
 ---
 
